@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Open Fortress Refragged</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<img id="background" src="maps/noimage.jpg" alt="">
+
+	<div id="mapPanel">
+		<svg viewBox="0 0 690 270"><path d="M-5,-5 H676 L-5,262 Z"/></svg>
+		<div id="onYourWay">You're on your way to...</div>
+		<div id="mapName"></div>
+		<div id="gametype"></div>
+	</div>
+
+	<div id="logo">
+		<svg viewBox="0 0 330 105"><path d="M335,3 L14,10 Q4,11 6,20 L20,89 Q22,96 30,96 L335,100 Z"/></svg>
+		<div>Open Fortress</div>
+		<div>Refragged</div>
+	</div>
+
+	<div id="track">
+		<svg viewBox="0 0 400 66" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M405,2 L10,9 Q3,10 5,16 L14,56 Q16,62 23,62 L405,64 Z"/></svg>
+		<img src="images/note.png" alt="">
+		<div id="trackLabel">NOW PLAYING</div>
+		<div id="trackTitle"></div>
+		<div id="trackArtist"></div>
+	</div>
+
+	<div id="files"></div>
+
+	<div id="tipPanel">
+		<svg viewBox="0 0 540 140"><path d="M-5,4 L478,28 Q486,29 489,36 L532,145 H-5 Z"/></svg>
+		<div id="tipTitle">Tip</div>
+		<div id="tipText"></div>
+	</div>
+
+	<div id="bottomBar">
+		<div id="progress">
+			<div id="progressFill"></div>
+			<div id="progressText">Loading...</div>
+		</div>
+		<div id="status">Retrieving server info...</div>
+		<div id="fileCount"></div>
+	</div>
+
+	<script src="config.js"></script>
+	<script src="loading.js"></script>
+</body>
+</html>

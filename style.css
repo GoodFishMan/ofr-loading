@@ -1,0 +1,268 @@
+@font-face {
+	font-family: "TF2 Build";
+	src: url("fonts/tf2build.ttf");
+}
+
+@font-face {
+	font-family: "TF2 Secondary";
+	src: url("fonts/tf2secondary.ttf");
+}
+
+/* 1rem is 10 units of the 1280 x 720 hud, loading.js sets it */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background: #391429;
+	color: #f4ead0;
+	font-family: "TF2 Secondary", sans-serif;
+	overflow: hidden;
+	cursor: default;
+}
+
+body > div {
+	position: absolute;
+}
+
+svg {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+}
+
+path {
+	fill: rgba(24, 21, 20, 0.94);
+	stroke: #efe6c8;
+	stroke-width: 2;
+}
+
+#background {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+#mapPanel {
+	left: 0;
+	top: 0;
+	width: 69rem;
+	height: 27rem;
+}
+
+#mapPanel div, #logo div, #trackTitle, #trackLabel, #trackArtist, #tipTitle, #progressText {
+	position: absolute;
+	white-space: nowrap;
+	text-shadow: 0.1rem 0.1rem 0 rgba(30, 25, 21, 0.9);
+}
+
+#onYourWay, #mapName, #gametype, #logo, #trackTitle, #tipTitle, #progressText {
+	font-family: "TF2 Build", sans-serif;
+	text-transform: uppercase;
+}
+
+#mapPanel #onYourWay {
+	left: 1.6rem;
+	top: 1.2rem;
+	font-size: 2.3rem;
+}
+
+#mapPanel #mapName {
+	left: 1.6rem;
+	top: 3.8rem;
+	font-size: 7.4rem;
+	line-height: 8.4rem;
+	text-shadow: 0.2rem 0.2rem 0 rgba(30, 25, 21, 0.9);
+}
+
+#mapPanel #gametype {
+	left: 1.6rem;
+	top: 12.6rem;
+	font-size: 1.95rem;
+	color: #d6ccb4;
+}
+
+#logo {
+	right: 0;
+	top: 1.6rem;
+	width: 33rem;
+	height: 10.5rem;
+}
+
+#logo path, #track path {
+	fill: rgba(93, 72, 117, 0.95);
+}
+
+#logo div {
+	right: 2.7rem;
+	font-size: 3.1rem;
+	line-height: 3.3rem;
+	text-shadow: 0.2rem 0.2rem 0 rgba(30, 25, 21, 0.9);
+}
+
+#logo div:nth-of-type(1) {
+	top: 1.9rem;
+}
+
+#logo div:nth-of-type(2) {
+	top: 5.2rem;
+}
+
+#track {
+	right: 0;
+	top: 13.6rem;
+	min-width: 18rem;
+	height: 6.6rem;
+	padding: 0 2.7rem 0 6.4rem;
+	transform: translateX(105%);
+	transition: transform 0.35s ease-out;
+}
+
+#track.shown {
+	transform: none;
+}
+
+#track img {
+	position: absolute;
+	left: 2.6rem;
+	top: 1.9rem;
+	width: 2.9rem;
+}
+
+#track #trackLabel, #track #trackTitle, #track #trackArtist {
+	position: relative;
+	text-align: right;
+}
+
+#trackLabel {
+	padding-top: 1rem;
+	font-size: 1.25rem;
+	line-height: 1.4rem;
+}
+
+#trackTitle {
+	font-size: 1.85rem;
+	line-height: 2rem;
+}
+
+#trackArtist {
+	font-size: 1.45rem;
+	line-height: 1.5rem;
+}
+
+#files {
+	right: 1.6rem;
+	bottom: 9rem;
+	width: 40rem;
+}
+
+.file {
+	height: 2.5rem;
+	margin-top: 0.3rem;
+	padding: 0 1rem;
+	border-radius: 0.5rem;
+	background: rgba(24, 21, 20, 0.86);
+	color: #d6ccb4;
+	font-size: 1.45rem;
+	line-height: 2.5rem;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.file:last-child {
+	background: #f4ead0;
+	color: #232323;
+}
+
+#tipPanel {
+	left: 0;
+	bottom: 7.3rem;
+	width: 54rem;
+	height: 14rem;
+}
+
+#tipTitle {
+	left: 1.6rem;
+	top: 2.4rem;
+	font-size: 1.95rem;
+}
+
+#tipText {
+	position: absolute;
+	left: 1.6rem;
+	top: 5rem;
+	width: 46rem;
+	font-size: 1.7rem;
+	line-height: 2.1rem;
+	transition: opacity 0.3s;
+}
+
+#bottomBar {
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 7.5rem;
+	background: #181514;
+	border-top: 0.2rem solid #efe6c8;
+}
+
+#progress {
+	position: absolute;
+	left: 1.2rem;
+	top: 1.6rem;
+	width: 42rem;
+	height: 4rem;
+	border: 0.2rem solid #efe6c8;
+	border-radius: 0.8rem;
+	background: #34302d;
+	overflow: hidden;
+}
+
+#progressFill {
+	width: 0;
+	height: 100%;
+	background: #5d4875;
+	transition: width 0.4s ease-out;
+}
+
+#progressText {
+	left: 0.9rem;
+	top: 0;
+	font-size: 2.3rem;
+	line-height: 3.6rem;
+}
+
+#status {
+	position: absolute;
+	left: 44.8rem;
+	right: 20rem;
+	top: 1.6rem;
+	font-size: 2.6rem;
+	line-height: 4rem;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+#fileCount {
+	display: none;
+	position: absolute;
+	right: 1.6rem;
+	top: 1.6rem;
+	min-width: 16rem;
+	height: 4rem;
+	padding: 0 1.4rem;
+	border: 0.2rem solid #efe6c8;
+	border-radius: 0.8rem;
+	background: #34302d;
+	font-family: "TF2 Build", sans-serif;
+	font-size: 1.95rem;
+	line-height: 3.7rem;
+	text-align: center;
+}
