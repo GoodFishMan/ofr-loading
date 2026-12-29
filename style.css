@@ -55,13 +55,13 @@ path {
 	height: 27rem;
 }
 
-#mapPanel div, #logo div, #trackTitle, #trackLabel, #trackArtist, #tipTitle, #progressText {
+#mapPanel div, #notice div, #tipTitle, #progressText {
 	position: absolute;
 	white-space: nowrap;
 	text-shadow: 0.1rem 0.1rem 0 rgba(30, 25, 21, 0.9);
 }
 
-#onYourWay, #mapName, #gametype, #logo, #trackTitle, #tipTitle, #progressText {
+#onYourWay, #mapName, #gametype, #notice, #tipTitle, #progressText {
 	font-family: "TF2 Build", sans-serif;
 	text-transform: uppercase;
 }
@@ -87,72 +87,17 @@ path {
 	color: #d6ccb4;
 }
 
-#logo {
+#notice {
 	right: 0;
 	top: 1.6rem;
-	width: 33rem;
-	height: 10.5rem;
+	width: 40rem;
+	height: 6rem;
 }
 
-#logo path, #track path {
-	fill: rgba(93, 72, 117, 0.95);
-}
-
-#logo div {
-	right: 2.7rem;
-	font-size: 3.1rem;
-	line-height: 3.3rem;
-	text-shadow: 0.2rem 0.2rem 0 rgba(30, 25, 21, 0.9);
-}
-
-#logo div:nth-of-type(1) {
-	top: 1.9rem;
-}
-
-#logo div:nth-of-type(2) {
-	top: 5.2rem;
-}
-
-#track {
-	right: 0;
-	top: 13.6rem;
-	min-width: 18rem;
-	height: 6.6rem;
-	padding: 0 2.7rem 0 6.4rem;
-	transform: translateX(105%);
-	transition: transform 0.35s ease-out;
-}
-
-#track.shown {
-	transform: none;
-}
-
-#track img {
-	position: absolute;
-	left: 2.6rem;
-	top: 1.9rem;
-	width: 2.9rem;
-}
-
-#track #trackLabel, #track #trackTitle, #track #trackArtist {
-	position: relative;
-	text-align: right;
-}
-
-#trackLabel {
-	padding-top: 1rem;
-	font-size: 1.25rem;
-	line-height: 1.4rem;
-}
-
-#trackTitle {
-	font-size: 1.85rem;
-	line-height: 2rem;
-}
-
-#trackArtist {
-	font-size: 1.45rem;
-	line-height: 1.5rem;
+#notice div {
+	right: 1.6rem;
+	font-size: 2.3rem;
+	line-height: 5.8rem;
 }
 
 #files {

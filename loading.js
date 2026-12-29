@@ -2,7 +2,6 @@ var totalFiles = 0;
 var progress = 0;
 var gameVolume = 1;
 var song = 0;
-var songFile = 0;
 var tip = 0;
 var audio = new Audio();
 
@@ -100,21 +99,20 @@ function showTip() {
 }
 
 function updateVolume() {
-	audio.volume = Math.max(0, Math.min(1, MUSIC_VOLUME * gameVolume));
+	var volume = MUSIC_VOLUME * gameVolume;
+	var timeLeft = audio.duration - audio.currentTime;
+	if (timeLeft < FADE_TIME) {
+		volume = volume * timeLeft / FADE_TIME;
+	}
+	audio.volume = Math.max(0, Math.min(1, volume));
 }
 
-function playFile() {
-	audio.src = "music/" + MUSIC[song].files[songFile];
+function playSong() {
+	audio.src = "music/" + MUSIC[song];
 	var playing = audio.play();
 	if (playing) {
 		playing.catch(function() {});
 	}
-}
-
-function playSong() {
-	songFile = 0;
-	getElement("track").className = "";
-	playFile();
 }
 
 function nextSong() {
@@ -122,20 +120,7 @@ function nextSong() {
 	playSong();
 }
 
-audio.onplaying = function() {
-	getElement("trackTitle").textContent = MUSIC[song].title;
-	getElement("trackArtist").textContent = MUSIC[song].artist;
-	getElement("track").className = "shown";
-};
-
-audio.onended = function() {
-	songFile++;
-	if (songFile < MUSIC[song].files.length) {
-		playFile();
-	} else {
-		nextSong();
-	}
-};
+audio.onended = nextSong;
 
 // a missing file just goes to the next song
 audio.onerror = function() {
@@ -231,6 +216,7 @@ showTip();
 setInterval(showTip, TIP_TIME * 1000);
 setProgress(5);
 updateVolume();
+setInterval(updateVolume, 50);
 playSong();
 var map = getSetting("map");
 if (map) {

@@ -1,31 +1,15 @@
 var GAMETYPE = "Deathmatch";
 var MUSIC_VOLUME = 0.5;
+var FADE_TIME = 4;
 var TIP_TIME = 10;
 var FILE_ROWS = 8;
 
-// files play in order, so the intro goes first
 var MUSIC = [
-	{ title: "At Fortress' Gate", artist: "MrModez", files: ["afg_loop_intro.ogg", "afg_loop.ogg"] },
-	{ title: "Badworks", artist: "ChargingTurnip", files: ["badworks_intro.ogg", "badworks_loop.ogg"] },
-	{ title: "Nuclear Sticky Trap", artist: "Thoopje", files: ["crossfire.ogg"] },
-	{ title: "Caught up in the Crossfire", artist: "Mace & Thoopje", files: ["crossfire2.ogg"] },
-	{ title: "Dance Floor", artist: "ChargingTurnip", files: ["Dance_Floor_Intro.ogg", "Dance_Floor_Loop.ogg"] },
-	{ title: "Discontech", artist: "ChargingTurnip", files: ["discontech_intro.ogg", "discontech_loop.ogg"] },
-	{ title: "DEATHMATCH!", artist: "Magnus & MrModez", files: ["dm_loop.ogg"] },
-	{ title: "Skate Theme", artist: "Thoopje", files: ["dm_skateb3loop_intro.ogg", "dm_skateb3loop.ogg"] },
-	{ title: "TurFunk", artist: "ChargingTurnip", files: ["TurFunk_Intro.ogg", "TurFunk_Loop.ogg"] },
-	{ title: "Chase", artist: "Thoopje", files: ["dmchase_loop.ogg"] },
-	{ title: "Chase", artist: "Thoopje", files: ["newspeed.ogg"] },
-	{ title: "Magnum Smooth", artist: "MrModez", files: ["dm_magnumsmooth_loop.ogg"] },
-	{ title: "Stalker", artist: "Magnus", files: ["stalker_loop.ogg"] },
-	{ title: "Shortwave", artist: "Magnus", files: ["shortwave_loop.ogg"] },
-	{ title: "Wiseau", artist: "Thoopje", files: ["dm_wiseau_loop_intro.ogg", "dm_wiseau_loop.ogg"] },
-	{ title: "Drawn and Quartered", artist: "Mattie Konig", files: ["drawnandquartered_intro.ogg", "drawnandquartered.ogg"] },
-	{ title: "Facility", artist: "ChargingTurnip, Magnus", files: ["Facility2_Intro.ogg", "Facility2_Loop.ogg"] },
-	{ title: "Get Psyched!", artist: "Thoopje & Lena", files: ["getpsychedloop.ogg"] },
-	{ title: "Lobsters on the Moon", artist: "Withered Rose & Thoopje & Magnus", files: ["lobstersonthemoon.ogg"] },
-	{ title: "The Long Ride", artist: "MrModez", files: ["stuff.ogg"] },
-	{ title: "Team Fortresque", artist: "Magnus", files: ["turbineturmoil_loop.ogg"] }
+	"BigGuns_Waiting.ogg",
+	"Overpowered.ogg",
+	"stealing.ogg",
+	"TurFunk_WaitingForPlayers.ogg",
+	"WaitingFor.ogg"
 ];
 
 // open fortress's own tips, only the ones that fit our gamemode
