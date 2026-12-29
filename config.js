@@ -1,5 +1,5 @@
 var GAMETYPE = "Deathmatch";
-var MUSIC_VOLUME = 0.5;
+var MUSIC_VOLUME = 0.2;
 var FADE_TIME = 4;
 var TIP_TIME = 10;
 var FILE_ROWS = 8;
